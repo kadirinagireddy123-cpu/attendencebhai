@@ -1,0 +1,6 @@
+{
+  "name": "Smart Attendance Monitoring System",
+  "description": "Smart Attendance Monitoring System for Coaching Centres with QR, geofence anti-proxy checks, face check-in, parent alerts, and analytics.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": []
+}
